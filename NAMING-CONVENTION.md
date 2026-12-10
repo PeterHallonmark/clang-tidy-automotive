@@ -6,10 +6,6 @@ This document defines the naming conventions for clang-tidy-automotive checks, c
 
 All check IDs use the `automotive-` prefix. 
 
-### Descriptive Names
-
-Descriptive names indicate what the check detects without requiring knowledge of MISRA rule numbers.
-
 **Format:** `automotive-{prefix}-{description}`
 
 **Examples:**
@@ -30,7 +26,7 @@ Descriptive names indicate what the check detects without requiring knowledge of
 
 ## Class Name Convention
 
-Check classes use descriptive names with standard prefixes. The class name does **not** include MISRA rule IDs.
+Check classes use descriptive names with standard prefixes. 
 
 ### Class Name Prefixes
 
@@ -66,12 +62,6 @@ Register checks in the appropriate component's `*Component.cpp`:
 ```cpp
 CheckFactories.registerCheck<AvoidGotoCheck>("automotive-avoid-goto");
 ```
-
-## Benefits
-
-* **Clarity in Code**: Developers understand checks without memorizing rule IDs
-* **Scalability**: Supports multiple MISRA versions simultaneously
-* **Moveable**: A check can be moved to a more generic set of checks within LLVM without renaming
 
 ## Adding a New Check
 
