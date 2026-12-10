@@ -16,7 +16,6 @@ namespace clang::tidy::automotive {
 /// FIXME: Write a short description.
 ///
 /// For the user-facing documentation see:
-/// http://clang.llvm.org/extra/clang-tidy/checks/misra/AvoidRestrictType.html
 class AvoidRestrictTypeCheck : public ClangTidyCheck {
 public:
   AvoidRestrictTypeCheck(StringRef Name, ClangTidyContext *Context)

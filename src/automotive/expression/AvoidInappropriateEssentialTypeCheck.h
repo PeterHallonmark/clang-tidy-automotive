@@ -43,7 +43,6 @@ public:
   void check(const ast_matchers::MatchFinder::MatchResult &Result) override;
 
 private:
-  /// Essential type categories based on MISRA Essential Type Model
   enum class EssentialType {
     Boolean,
     Character,

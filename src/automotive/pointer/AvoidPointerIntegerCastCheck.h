@@ -13,7 +13,6 @@
 
 namespace clang::tidy::automotive {
 
-/// @ingroup misra-c25-pointer
 /// @brief Detects casts between pointer and integer types.
 ///
 /// A conversion should not be performed between a pointer to object and an

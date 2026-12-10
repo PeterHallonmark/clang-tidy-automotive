@@ -16,7 +16,6 @@ namespace clang::tidy::automotive {
 /// FIXME: Write a short description.
 ///
 /// For the user-facing documentation see:
-/// http://clang.llvm.org/extra/clang-tidy/checks/misra/Wrong-Null-Pointer-Value.html
 class WrongNullPointerValueCheck : public ClangTidyCheck {
 public:
   WrongNullPointerValueCheck(StringRef Name, ClangTidyContext *Context)

@@ -18,7 +18,6 @@ namespace clang::tidy::automotive {
 /// FIXME: Write a short description.
 ///
 /// For the user-facing documentation see:
-/// http://clang.llvm.org/extra/clang-tidy/checks/misra/comment-within-comment.html
 class AvoidCommentWithinCommentCheck : public ClangTidyCheck {
 public:
   AvoidCommentWithinCommentCheck(StringRef Name, ClangTidyContext *Context,

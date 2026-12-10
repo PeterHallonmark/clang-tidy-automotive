@@ -16,7 +16,6 @@ namespace clang::tidy::automotive {
 /// FIXME: Write a short description.
 ///
 /// For the user-facing documentation see:
-/// http://clang.llvm.org/extra/clang-tidy/checks/misra/missing-default-in-switch-statement.html
 class MissingDefaultInSwitchStmtCheck : public ClangTidyCheck {
 public:
   MissingDefaultInSwitchStmtCheck(StringRef Name, ClangTidyContext *Context)

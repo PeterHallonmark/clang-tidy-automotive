@@ -16,7 +16,6 @@ namespace clang::tidy::automotive {
 /// FIXME: Write a short description.
 ///
 /// For the user-facing documentation see:
-/// http://clang.llvm.org/extra/clang-tidy/checks/misra/avoid-setjmp.html
 class AvoidSetjmpHeaderCheck : public AvoidApiCheck {
 public:
   AvoidSetjmpHeaderCheck(StringRef Name, ClangTidyContext *Context);

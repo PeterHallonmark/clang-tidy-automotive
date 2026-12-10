@@ -60,8 +60,7 @@ void AvoidStaticInArrayParamCheck::check(
     StringRef AfterStatic = AfterBracket.substr(6);
     if (AfterStatic.empty() || !std::isalnum(AfterStatic[0])) {
       diag(Param->getLocation(),
-           "array parameter '%0' uses 'static' keyword which is not permitted "
-           "by MISRA C")
+           "array parameter '%0' uses 'static'")
           << Param->getName();
     }
   }

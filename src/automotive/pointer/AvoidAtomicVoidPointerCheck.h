@@ -16,7 +16,6 @@ namespace clang::tidy::automotive {
 /// FIXME: Write a short description.
 ///
 /// For the user-facing documentation see:
-/// http://clang.llvm.org/extra/clang-tidy/checks/misra/AvoidAtomicVoidPointer.html
 class AvoidAtomicVoidPointerCheck : public ClangTidyCheck {
 public:
   AvoidAtomicVoidPointerCheck(StringRef Name, ClangTidyContext *Context)
